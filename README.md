@@ -10,7 +10,7 @@ baseband.
 
 ## Overview
 
-Starting from a faithfully reproduced ROM-free, conflict-free baseline, three
+Starting from a ROM-free, conflict-free baseline, three
 optimizations jointly reduce idle-cycle energy, active-cycle latency, and
 storage precision **without changing the underlying dataflow**:
 
